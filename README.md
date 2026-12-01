@@ -1,7 +1,5 @@
 ## Benjamin Shi
 
-I build RL environments, benchmarks and post-training data for healthcare AI. I co-founded [Arcophos](https://arcophos.com), an applied research lab building healthcare-domain RL environments, post-training datasets, clinical benchmarks and safety evaluations for frontier AI labs. Before that I built RL environments and GDPval-style task sets at a multi-billion-dollar human data company, and worked in healthcare private equity at General Atlantic.
-
 Most of my work lives in private company repositories. These are the personal projects I keep in the open:
 
 - **[pandemicbench](https://github.com/benjaminys04/pandemicbench)**: a satirical benchmark counting the pandemics each frontier AI model has accidentally caused. The count is zero. Live at [pandemicbench.com](https://pandemicbench.com).
