@@ -3,5 +3,5 @@
 some of my personal projects :)
 - **[capyduel](https://github.com/benjaminys04/capyduel)**: live at [capyduel.com](https://capyduel.com).
 - **[pandemicbench](https://github.com/benjaminys04/pandemicbench)**: live at [pandemicbench.com](https://pandemicbench.com).
-- **[personal website](https://github.com/benjaminys04/benjamin-shi-site)**: live at [benjaminys.com](https://benjaminys.com).
 - **[parakletos ventures](https://github.com/benjaminys04/Parakletos)**: live at [parakletos.vc](https://parakletos.vc).
+- **[my personal website](https://github.com/benjaminys04/benjamin-shi-site)**: live at [benjaminys.com](https://benjaminys.com).
