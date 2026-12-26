@@ -1,6 +1,6 @@
 ## Benjamin Shi
 
-some of my personal projects :)
+some of my personal projects yayy :)
 - **[capyduel](https://github.com/benjaminys04/capyduel)**: live at [capyduel.com](https://capyduel.com).
 - **[pandemicbench](https://github.com/benjaminys04/pandemicbench)**: live at [pandemicbench.com](https://pandemicbench.com).
 - **[parakletos ventures](https://github.com/benjaminys04/Parakletos)**: live at [parakletos.vc](https://parakletos.vc).
